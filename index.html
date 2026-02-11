@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Silent Crisis | Adriatic Plastic Pollution</title>
+    <style>
+        :root {
+            --dark-void: #0a0e14;
+            --blood-orange: #ff4d00;
+            --ocean-depths: #102a43;
+            --ice-blue: #d9e2ec;
+            --warning-yellow: #ffb700;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--dark-void);
+            color: var(--ice-blue);
+            line-height: 1.7;
+        }
+
+        /* --- NAVIGATION --- */
+        nav {
+            padding: 20px 5%;
+            background: rgba(10, 14, 20, 0.95);
+            display: flex;
+            justify-content: space-between;
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(217, 226, 236, 0.1);
+        }
+
+        .logo { font-weight: 800; font-size: 1.5rem; color: var(--blood-orange); letter-spacing: 1px; }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(10,14,20,0.8), rgba(10,14,20,0.8)), url('https://images.unsplash.com/photo-1621451537084-482c73073a0f?auto=format&fit=crop&q=80');
+            background-size: cover;
+            padding: 20px;
+        }
+
+        .hero h1 { font-size: clamp(2.5rem, 8vw, 5rem); color: white; margin-bottom: 10px; }
+        .hero p { font-size: 1.5rem; max-width: 700px; margin-bottom: 30px; color: var(--ice-blue); }
+
+        /* --- STATISTICS GRID --- */
+        .stats-section { padding: 100px 10%; background: #0f172a; }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .stat-card {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 40px;
+            border-radius: 15px;
+            border-left: 5px solid var(--blood-orange);
+            transition: 0.4s;
+        }
+
+        .stat-card:hover { background: rgba(255, 255, 255, 0.08); transform: translateY(-10px); }
+
+        .big-percent { font-size: 4rem; font-weight: 900; color: var(--blood-orange); display: block; }
+        .stat-label { font-size: 1.2rem; font-weight: bold; margin-bottom: 10px; display: block; color: white;}
+
+        /* --- HARM SECTION --- */
+        .harm-section { padding: 100px 10%; background-color: var(--dark-void); }
+        .harm-item { display: flex; align-items: center; margin-bottom: 80px; flex-wrap: wrap; gap: 40px;}
+        .harm-content { flex: 1; min-width: 300px; }
+        .harm-content h2 { font-size: 2.5rem; color: var(--warning-yellow); margin-bottom: 20px; }
+
+        /* --- THE CALL TO ACTION --- */
+        .manifesto {
+            padding: 100px 10%;
+            background: var(--blood-orange);
+            color: white;
+            text-align: center;
+        }
+
+        .manifesto h2 { font-size: 3rem; margin-bottom: 30px; }
+        .manifesto p { font-size: 1.6rem; max-width: 900px; margin: 0 auto; line-height: 1.4; font-weight: 500;}
+
+        footer { text-align: center; padding: 40px; font-size: 0.9rem; color: #627d98; }
+
+        .scroll-indicator {
+            color: var(--blood-orange);
+            margin-top: 20px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce { 0%, 20%, 50%, 80%, 100% {transform: translateY(0);} 40% {transform: translateY(-10px);} 60% {transform: translateY(-5px);} }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">ADRIATIC EMERGENCY</div>
+    </nav>
+
+    <section class="hero">
+        <h1>DROWNING IN PLASTIC</h1>
+        <p>A plastic graveyard is forming beneath the surface of the Albanian Riviera. This is not a prediction. It is happening now.</p>
+        <div class="scroll-indicator">▼ SCROLL TO WITNESS THE DATA</div>
+    </section>
+
+    <section class="stats-section">
+        <h2 style="text-align: center; font-size: 3rem; margin-bottom: 20px;">The Numbers of Ruin</h2>
+        <div class="grid">
+            <div class="stat-card">
+                <span class="big-percent">95%</span>
+                <span class="stat-label">Total Litter</span>
+                <p>95% of the waste floating in the Adriatic Sea is composed of indestructible polymers (plastics).</p>
+            </div>
+            <div class="stat-card">
+                <span class="big-percent">100%</span>
+                <span class="stat-label">Contamination</span>
+                <p>In recent studies, every single water sample taken from the Albanian coast contained microplastics.</p>
+            </div>
+            <div class="stat-card">
+                <span class="big-percent">40%</span>
+                <span class="stat-label">Species Decline</span>
+                <p>Plastic ingestion and entanglement have contributed to a 40% decline in local marine biodiversity over the last 3 decades.</p>
+            </div>
+            <div class="stat-card">
+                <span class="big-percent">733t</span>
+                <span class="stat-label">Annual River Dump</span>
+                <p>The Ishëm River acts as a plastic artery, pumping 733 tonnes of waste directly into the sea every year.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="harm-section">
+        <div class="harm-item">
+            <div class="harm-content">
+                <h2>Biological Suffocation</h2>
+                <p>Marine life cannot distinguish between food and poison. When Loggerhead turtles (Caretta caretta) in the Adriatic ingest plastic bags, it causes "floating syndrome," where they cannot dive for food, leading to slow, agonizing starvation. <strong>35% of turtles found dead on our shores have stomachs filled with plastic.</strong></p>
+            </div>
+        </div>
+
+        <div class="harm-item">
+            <div class="harm-content">
+                <h2>The Human Price Tag</h2>
+                <p>Plastic does not disappear; it shrinks. Microplastics absorb toxic chemicals like PCBs and DDT. When fish eat these, the toxins accumulate in their flesh. By the time that fish reaches a dinner plate in Tirana or Durrës, it is a chemical cocktail. <strong>We are poisoning ourselves.</strong></p>
+            </div>
+        </div>
+
+        <div class="harm-item">
+            <div class="harm-content">
+                <h2>Ghost Ecosystems</h2>
+                <p>Abandoned fishing gear nets, lines, and traps made of plastic are "Ghost Fishing." They kill long after the fishermen are gone. In the Adriatic, there are an estimated <strong>26,000 pieces of floating litter per square kilometer.</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="manifesto">
+        <h2>WE STAND OR FALL TOGETHER</h2>
+        <p>
+            This is not a problem for scientists alone. This is not a problem for the government alone. 
+            The Adriatic Sea is our heritage, our food, and our future. If we do not fight as one if we do not unite our voices, our laws, and our daily habits we will be the generation that watched the sea die. 
+            <br><br>
+            <strong>The time for "fighting against" is over. The time for "fighting together" is now.</strong>
+        </p>
+    </section>
+
+    <footer>
+        ASEF 2026 | PROJECT: ADRIATIC PLASTIC CRISIS | DATA SOURCE: UNEP & REGIONAL MARINE STUDIES
+    </footer>
+
+</body>
+</html>
